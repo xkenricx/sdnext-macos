@@ -1,0 +1,4 @@
+.DS_Store
+*.log
+repo/venv/
+repo/sdnext.log
